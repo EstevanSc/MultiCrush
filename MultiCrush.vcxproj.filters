@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Fichiers sources">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Fichiers d%27en-tête">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Fichiers de ressources">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Fichiers d%27en-tête\UI">
+      <UniqueIdentifier>{b58b8b3b-e888-4668-a955-101fc25e1f57}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Fichiers sources\UI">
+      <UniqueIdentifier>{515929f1-7359-4b09-a275-1b3048c1864d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Fichiers d%27en-tête\GameLogic">
+      <UniqueIdentifier>{32225d52-01ef-4b7f-8a6c-132b75b7b091}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Fichiers sources\GameLogic">
+      <UniqueIdentifier>{044e87df-f593-4fc2-b9a2-214ac9983337}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Fichiers sources\Candies">
+      <UniqueIdentifier>{7e38f740-1b02-4388-a503-421c3a3990ea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Fichiers d%27en-tête\Candies">
+      <UniqueIdentifier>{acb4f136-d7fe-4c0d-86e8-2e16138cc99d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Fichiers d%27en-tête\Managers">
+      <UniqueIdentifier>{effc8fec-20be-4611-ad32-cf8f2e751dee}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Fichiers sources\Managers">
+      <UniqueIdentifier>{16ef3750-ad94-43a0-b6f7-adef94d1d44d}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="UI\Button.cpp">
+      <Filter>Fichiers sources\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\GameOverScreen.cpp">
+      <Filter>Fichiers sources\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\Menu.cpp">
+      <Filter>Fichiers sources\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\ScoreboardScreen.cpp">
+      <Filter>Fichiers sources\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\SettingsScreen.cpp">
+      <Filter>Fichiers sources\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\TitleScreen.cpp">
+      <Filter>Fichiers sources\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="GameLogic\Game.cpp">
+      <Filter>Fichiers sources\GameLogic</Filter>
+    </ClCompile>
+    <ClCompile Include="GameLogic\Grid.cpp">
+      <Filter>Fichiers sources\GameLogic</Filter>
+    </ClCompile>
+    <ClCompile Include="Candies\Candy.cpp">
+      <Filter>Fichiers sources\Candies</Filter>
+    </ClCompile>
+    <ClCompile Include="Candies\Disco.cpp">
+      <Filter>Fichiers sources\Candies</Filter>
+    </ClCompile>
+    <ClCompile Include="Candies\HorizontalScratch.cpp">
+      <Filter>Fichiers sources\Candies</Filter>
+    </ClCompile>
+    <ClCompile Include="Candies\Pack.cpp">
+      <Filter>Fichiers sources\Candies</Filter>
+    </ClCompile>
+    <ClCompile Include="Candies\VerticalScratch.cpp">
+      <Filter>Fichiers sources\Candies</Filter>
+    </ClCompile>
+    <ClCompile Include="Managers\SoundManager.cpp">
+      <Filter>Fichiers sources\Managers</Filter>
+    </ClCompile>
+    <ClCompile Include="Managers\TextureManager.cpp">
+      <Filter>Fichiers sources\Managers</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="UI\Button.h">
+      <Filter>Fichiers d%27en-tête\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\GameOverScreen.h">
+      <Filter>Fichiers d%27en-tête\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\Menu.h">
+      <Filter>Fichiers d%27en-tête\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\ScoreboardScreen.h">
+      <Filter>Fichiers d%27en-tête\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\SettingsScreen.h">
+      <Filter>Fichiers d%27en-tête\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\TitleScreen.h">
+      <Filter>Fichiers d%27en-tête\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="GameLogic\Game.h">
+      <Filter>Fichiers d%27en-tête\GameLogic</Filter>
+    </ClInclude>
+    <ClInclude Include="GameLogic\Grid.h">
+      <Filter>Fichiers d%27en-tête\GameLogic</Filter>
+    </ClInclude>
+    <ClInclude Include="Candies\Candy.h">
+      <Filter>Fichiers d%27en-tête\Candies</Filter>
+    </ClInclude>
+    <ClInclude Include="Candies\Disco.h">
+      <Filter>Fichiers d%27en-tête\Candies</Filter>
+    </ClInclude>
+    <ClInclude Include="Candies\HorizontalScratch.h">
+      <Filter>Fichiers d%27en-tête\Candies</Filter>
+    </ClInclude>
+    <ClInclude Include="Candies\Pack.h">
+      <Filter>Fichiers d%27en-tête\Candies</Filter>
+    </ClInclude>
+    <ClInclude Include="Candies\VerticalScratch.h">
+      <Filter>Fichiers d%27en-tête\Candies</Filter>
+    </ClInclude>
+    <ClInclude Include="Managers\SoundManager.h">
+      <Filter>Fichiers d%27en-tête\Managers</Filter>
+    </ClInclude>
+    <ClInclude Include="Managers\TextureManager.h">
+      <Filter>Fichiers d%27en-tête\Managers</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Fichiers d%27en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="resource1.h">
+      <Filter>Fichiers d%27en-tête</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Assets\MultiCrush.ico">
+      <Filter>Fichiers de ressources</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="MultiCrush.rc">
+      <Filter>Fichiers de ressources</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

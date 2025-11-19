@@ -1,0 +1,5 @@
+Continuer
+Nouvelle Partie
+Parametres
+Scores
+Quitter
